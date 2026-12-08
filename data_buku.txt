@@ -1,0 +1,3 @@
+BK-001|Panduan Semester 1|Panna|4|2000|7|1
+BK-002|Dasar Pemrograman|Pande|0|2000|10|0
+BK-003|Dasar Basis Data|Anna|1|2000|6|0
